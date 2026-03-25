@@ -1,0 +1,11 @@
+{
+  "accounts": [
+    {
+      "name": "Account 1",
+      "session_token": "eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2Q0JDLUhTNTEyIiwia2lkIjoibnFmZ0pUMjNKdlBobHJwOHRuU0h5RVJHZE90Vkl6XzExeUtRY1hjZGNtRHN6c3Z4V09oUnV0WUtoWTBBUm1zaGx0UzFrTkIzTUxBSlZQZnZFa3BFSVEifQ..4Eb4BKx_tDlol7KKD2cnLw.XrDm2U1eCfv39sBc5UBvwiaGkl_wwWy1hx8WQEBrip8JuyoW0zjeYrp0F5tOQ0w0eh2hpiNaJ5Iqp0aytYJSH24XffKXbic3XPN0WHJKScPBimvKen7iJBkTBtzw9_-HIEmVWq7-9o6v4uTCxR8Xvv2JPwR5c5CBjAVorUjx8AeyWeqiu-VJtfRlk6K_7fQ5erhNFRuR_Jhutk89xhP4evC_pY1e3HUz1l84YdOqR_42kjgXgAJDtCG2FF9NBqDNbFeN1z6Ox2tCN73NfxBAhyaIkdYJUzHffr6_2XJ894sof7yosh2ldWwpvDOth-pJibh2u6uenttoDuM0XMivhe_WbzhsoaL04h0lOqkp1wsVd4ohsPvWag9f6WmwT5YtvIAibbLzcTKgzMb912IBPDUosC4emO4706VpcTnObg7aBfIlSvxEl3hc3C7RwkLuu6L4OlXZyY5S5miJqGeDRX4qooSBpadB1f-z2_Ilz7c386Zwf4Q5cSA79WkQVaWiuT3DH7FuDO3_UENKiQDotuYdEXqnAK_kgap9EHoNCelFVd4lrpB2HuaAwRn-MzLEbIkysoU6GhW8Lwm2IZY0Fw.Q40FEQoICF2kg8G2QUdEJCSnGIBsLCUI_Q54awRuTsE",
+      "cookies": "_ga=GA1.1.1688011660.1773725942",
+      "enabled": true,
+      "description": "Account 1"
+    }
+  ]
+}
